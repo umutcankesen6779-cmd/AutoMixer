@@ -20,8 +20,8 @@ juce_add_plugin(AutoMixerPlugin
     COPY_PLUGIN_AFTER_BUILD FALSE)
 
 target_sources(AutoMixerPlugin PRIVATE
-    Source/PluginProcessor.cpp
-    Source/PluginEditor.cpp)
+    PluginProcessor.cpp
+    PluginEditor.cpp)
 
 target_compile_definitions(AutoMixerPlugin PUBLIC
     JUCE_WEB_BROWSER=0
